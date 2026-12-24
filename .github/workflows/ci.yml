@@ -1,0 +1,8 @@
+# Goal: Build the iamge for DevBoard frontend and push to docker hub
+
+name: CI
+
+on: 
+ push: 
+  branches:
+    - 
